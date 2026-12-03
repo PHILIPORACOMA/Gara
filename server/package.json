@@ -16,6 +16,8 @@
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy",
     "db:seed": "node prisma/seed.js",
+    "db:create-pro": "node prisma/create-pro.js",
+    "db:create-admin": "node prisma/create-admin.js",
     "db:reset": "prisma migrate reset"
   },
   "prisma": {
